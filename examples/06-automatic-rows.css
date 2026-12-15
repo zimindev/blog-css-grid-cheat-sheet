@@ -1,0 +1,4 @@
+.grid {
+  grid-auto-rows: minmax(120px, auto); /* height of rows you did not describe */
+  grid-auto-flow: dense;               /* fills the holes */
+}

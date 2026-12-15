@@ -1,0 +1,29 @@
+.page>*{padding:16px;background:#8957e555;border:2px solid #d2a8ff;border-radius:12px}
+
+.page {
+  display: grid;
+  grid-template:
+    "header header header" auto
+    "menu   main   aside"  220px
+    "footer footer footer" auto
+    / 140px 1fr 140px;
+  gap: 12px;
+}
+
+.page header { grid-area: header; }
+.page nav    { grid-area: menu; }
+.page main   { grid-area: main; }
+.page aside  { grid-area: aside; }
+.page footer { grid-area: footer; }
+
+@media (max-width: 600px) {
+  .page {
+    grid-template:
+      "header"
+      "menu"
+      "main"
+      "aside"
+      "footer"
+      / 1fr;
+  }
+}

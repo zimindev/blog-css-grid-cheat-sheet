@@ -1,0 +1,8 @@
+.grid {
+  display: grid;
+  grid-template-columns: 200px 1fr 2fr; /* fixed, 1 share, 2 shares */
+  grid-template-rows: auto 1fr auto;
+  gap: 20px 12px;                       /* rows, columns */
+}
+
+.equal { grid-template-columns: repeat(3, minmax(0, 1fr)); }

@@ -1,0 +1,10 @@
+.grid {
+  justify-items: stretch;  /* items in cells, horizontally */
+  align-items: stretch;    /* items in cells, vertically */
+  place-items: center;     /* both at once */
+
+  justify-content: center; /* the whole grid in the container */
+  align-content: start;
+}
+
+.item { place-self: end; } /* one item */
